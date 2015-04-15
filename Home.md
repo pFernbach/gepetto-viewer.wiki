@@ -3,7 +3,9 @@
 _If you do not have the last version of the "gui" branch, from Jmirabel :_
 
 `- cd in hpp-corbaserver`
+
 `git remote add joseph https://github.com/jmirabel/hpp-corbaserver`
+
 `git fetch joseph`
 `git checkout -b gui joseph/gui`
 `git submodule update`
