@@ -52,11 +52,11 @@ git pull pFernbach<p>
 cd build/<p>
 make install<p>
 
-**Use it : **
+**Use it :**
 
 In your python client, you have acces to two new methods from the class Viewer :  
 
-'displayRoadmap (nameRoadmap,colorNode,radiusSphere,sizeAxis,colorEdge,[jointName])'<p>
+`displayRoadmap (nameRoadmap,colorNode,radiusSphere,sizeAxis,colorEdge,[jointName])`<p>
 
 Display the roadmap created by problem.solve()<p>
 colorNode : the color of the sphere for the nodes<p>
@@ -67,7 +67,7 @@ jointName : the link we want to display the configuration (by defaut, root link 
 BE CAREFULL : in the .py file wich init the robot, you must define a valid tf_root (this is the displayed joint by default)<p>
 notes : the edges are always straight lines and doesn't represent the real path beetwen the configurations of the nodes<p>
 
-'solveAndDisplay (nameRoadmap,numberIt,colorNode,radiusSphere,sizeAxis,colorEdge,[jointName])' <p>
+`solveAndDisplay (nameRoadmap,numberIt,colorNode,radiusSphere,sizeAxis,colorEdge,[jointName])`<p>
 
 Build the roadmap and diplay it during construction
 (delete existing roadmap if problem already solved )<p>
