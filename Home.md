@@ -10,47 +10,47 @@ git submodule update<p>
 cd in build/<p>
 make install<p>
 
--cd in gepetto-viewer
-git remote add pFernbach https://github.com/pFernbach/gepetto-viewer
-git fetch pFernbach
-git checkout -b gui pFernbach/joseph-gui
-cd build/
-make install
+-cd in gepetto-viewer<p>
+git remote add pFernbach https://github.com/pFernbach/gepetto-viewer<p>
+git fetch pFernbach<p>
+git checkout -b gui pFernbach/joseph-gui<p>
+cd build/<p>
+make install<p>
 
--cd in gepetto-viewer-corba
-git remote add pFernbach https://github.com/pFernbach/gepetto-viewer-corba
-git fetch pFernbach
-git checkout -b gui pFernbach/joseph-gui
-cd build/
-make install
+-cd in gepetto-viewer-corba<p>
+git remote add pFernbach https://github.com/pFernbach/gepetto-viewer-corba<p>
+git fetch pFernbach<p>
+git checkout -b gui pFernbach/joseph-gui<p>
+cd build/<p>
+make install<p>
 
-- cd in hpp-gepetto-viewer 
-git remote add pFernbach https://github.com/pFernbach/hpp-gepetto-viewer 
-git fetch pFernbach
-git checkout -b gui pFernbach/master
-cd build/
-make install
+- cd in hpp-gepetto-viewer <p>
+git remote add pFernbach https://github.com/pFernbach/hpp-gepetto-viewer <p>
+git fetch pFernbach<p>
+git checkout -b gui pFernbach/master<p>
+cd build/<p>
+make install<p>
 
 _If you already work on "gui" branch from jmirabel :_
 
 
--cd in gepetto-viewer
-git remote add pFernbach https://github.com/pFernbach/gepetto-viewer
-git pull pFernbach
-cd build/
-make install
+-cd in gepetto-viewer<p>
+git remote add pFernbach https://github.com/pFernbach/gepetto-viewer<p>
+git pull pFernbach<p>
+cd build/<p>
+make install<p>
 
--cd in gepetto-viewer-corba
-git remote add pFernbach https://github.com/pFernbach/gepetto-viewer-corba
-git pull pFernbach
-cd build/
-make install
+-cd in gepetto-viewer-corba<p>
+git remote add pFernbach https://github.com/pFernbach/gepetto-viewer-corba<p>
+git pull pFernbach<p>
+cd build/<p>
+make install<p>
 
-- cd in hpp-gepetto-viewer 
-git remote add pFernbach https://github.com/pFernbach/hpp-gepetto-viewer 
-git pull pFernbach
-cd build/
-make install
+- cd in hpp-gepetto-viewer <p>
+git remote add pFernbach https://github.com/pFernbach/hpp-gepetto-viewer <p>
+git pull pFernbach<p>
+cd build/<p>
+make install<p>
 
 **Use it : **
 
@@ -58,7 +58,7 @@ In your python client, you have acces to two new methods from the class Viewer :
 
 displayRoadmap (nameRoadmap,colorNode,radiusSphere,sizeAxis,colorEdge,[jointName])
 Display the roadmap created by problem.solve()
-colorNode : the color of the sphere for the nodes
+\param colorNode : the color of the sphere for the nodes
 param radiusSphere : the radius of the node
 param sizeAxis : size of axes (proportionnaly to the radius of the sphere) 0 = only sphere
 param colorEdge : the color of the edges
