@@ -3,12 +3,12 @@
 _If you do not have the last version of the "gui" branch, from Jmirabel :_
 
 - cd in hpp-corbaserver <p>
-git remote add joseph https://github.com/jmirabel/hpp-corbaserver
-git fetch joseph
-git checkout -b gui joseph/gui
-git submodule update
-cd in build/
-make install
+git remote add joseph https://github.com/jmirabel/hpp-corbaserver<p>
+git fetch joseph<p>
+git checkout -b gui joseph/gui<p>
+git submodule update<p>
+cd in build/<p>
+make install<p>
 
 -cd in gepetto-viewer
 git remote add pFernbach https://github.com/pFernbach/gepetto-viewer
