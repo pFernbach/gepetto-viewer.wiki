@@ -73,7 +73,6 @@ Build the roadmap and diplay it during construction
 (delete existing roadmap if problem already solved )<p>
 _nameRoadmap_ : name of the new roadmap<p>
 _numberIt_ : number of iteration beetwen to refresh of the roadmap<p>
-(be careful, if numberIt is too low it can crash gepetto-viewer-server)
 _colorNode_ : the color of the sphere for the nodes<p>
 _radiusSphere_ : the radius of the node<p>
 _sizeAxis_ : size of axes (proportionnaly to the radius of the sphere) 0 = only sphere<p>
