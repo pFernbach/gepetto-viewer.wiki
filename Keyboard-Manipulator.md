@@ -6,6 +6,7 @@ The KeyboardManipulator let you control the camera as a 6D free-flyer with keybo
 - space/c for up/down rotation
 - mouse (with left button) for yaw/pitch rotation
 
-- h or ? display the command.
+- h display the help .
+
 
 The implementation should be independant of the keyboard layout (azerty/qwerty) and use the active one when Gepetto-viewer window is build. (need to test it on other computer).
