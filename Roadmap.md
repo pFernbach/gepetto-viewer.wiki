@@ -130,8 +130,11 @@ This is the modified python script from the hpp tutorial :
     
     # display roadmap for the base of the robot (no specified joint)
     v.displayRoadmap("rmB",white,0.02,1,brown)
+    # display the path found in the roadmap : 
+    v.displayPathRoadmap("rmPath",0,red,0.03,1,red)
     # hide previous roadmap
     v.client.gui.removeFromGroup("rmB",v.sceneName)
+    v.client.gui.removeFromGroup("rmPath",v.sceneName)
     
     #display roadmap for the tools :
     v.displayRoadmap("rmR",blue,0.02,1,green,'r_gripper_tool_joint')
